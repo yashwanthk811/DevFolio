@@ -5,13 +5,13 @@ color and type system, Flexbox, and CSS Grid.
 
 ## Live site
 
-https://yashwanthk26301053-wq.github.io/DevFolio/
+https://yashwanthk811.github.io/DevFolio/
 
 
 ## Run locally
 
 ```bash
-git clone https://github.com/yashwanthk26301053-wq/devfolio.git
+git clone https://github.com/yashwanthk811/devfolio.git
 cd devfolio
 ```
 
@@ -25,8 +25,8 @@ Then just open `index.html` in your browser. That's it.
 - One responsive breakpoint (`@media (min-width: ...)`)
 - Deployed with GitHub Pages
 
-Repository URL: https://github.com/yashwanthk26301053-wq/devfolio
-Live URL: https://yashwanthk26301053-wq.github.io/devfolio/
+Repository URL: https://github.com/yashwanthk2811/devfolio
+Live URL: https://yashwanthk811/devfolio/
 
 ### Build checklist
 - [x] header, main, footer + sections for about and projects
